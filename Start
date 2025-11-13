@@ -1,0 +1,11 @@
+echo "# # Clone the Denaro repository to your local machine.
+git clone https://github.com/denaro-coin/denaro.git
+
+# Change directory to the cloned repository.
+cd denaro
+
+# Make the setup script executable.
+chmod +x setup.sh
+
+# Execute the setup script with optional arguments if needed.
+./setup.sh [--skip-prompts] [--setup-db] [--skip-package-install]
